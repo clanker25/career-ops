@@ -1,0 +1,82 @@
+{
+  "ats": {
+    "en-short-no-photo": 1,
+    "en-short-photo": 1,
+    "en-long-no-photo": 1,
+    "en-long-photo": 3,
+    "zh-short-no-photo": 1,
+    "zh-short-photo": 1,
+    "zh-long-no-photo": 1,
+    "zh-long-photo": 2
+  },
+  "compact": {
+    "en-short-no-photo": 1,
+    "en-short-photo": 1,
+    "en-long-no-photo": 2,
+    "en-long-photo": 2,
+    "zh-short-no-photo": 1,
+    "zh-short-photo": 1,
+    "zh-long-no-photo": 2,
+    "zh-long-photo": 2
+  },
+  "executive": {
+    "en-short-no-photo": 0,
+    "en-short-photo": 1,
+    "en-long-no-photo": 2,
+    "en-long-photo": 2,
+    "zh-short-no-photo": 1,
+    "zh-short-photo": 1,
+    "zh-long-no-photo": 2,
+    "zh-long-photo": 2
+  },
+  "jake": {
+    "en-short-no-photo": 1,
+    "en-short-photo": 0,
+    "en-long-no-photo": 2,
+    "en-long-photo": 2,
+    "zh-short-no-photo": 1,
+    "zh-short-photo": 2,
+    "zh-long-no-photo": 2,
+    "zh-long-photo": 2
+  },
+  "leadership": {
+    "en-short-no-photo": 1,
+    "en-short-photo": 0,
+    "en-long-no-photo": 2,
+    "en-long-photo": 2,
+    "zh-short-no-photo": 1,
+    "zh-short-photo": 1,
+    "zh-long-no-photo": 2,
+    "zh-long-photo": 2
+  },
+  "modern": {
+    "en-short-no-photo": 1,
+    "en-short-photo": 1,
+    "en-long-no-photo": 2,
+    "en-long-photo": 2,
+    "zh-short-no-photo": 1,
+    "zh-short-photo": 1,
+    "zh-long-no-photo": 1,
+    "zh-long-photo": 3
+  },
+  "standard": {
+    "en-short-no-photo": 0,
+    "en-short-photo": 1,
+    "en-long-no-photo": 2,
+    "en-long-photo": 1,
+    "zh-short-no-photo": 1,
+    "zh-short-photo": 1,
+    "zh-long-no-photo": 2,
+    "zh-long-photo": 2
+  },
+  "zh-minimal": {
+    "en-short-no-photo": 1,
+    "en-short-photo": 1,
+    "en-long-no-photo": 2,
+    "en-long-photo": 2,
+    "zh-short-no-photo": 1,
+    "zh-short-photo": 1,
+    "zh-long-no-photo": 2,
+    "zh-long-photo": 2
+  }
+}
